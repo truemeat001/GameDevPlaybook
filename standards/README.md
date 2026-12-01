@@ -1,0 +1,19 @@
+# 制作规范索引 v1.1（2026-11-26）
+0. [制作人及多Agent](00-producer-and-workflow.md)
+1. [玩法](01-gameplay.md)
+2. [数值](02-balance.md)
+3. [交互](03-interaction.md)
+4. [UI 美术](04-ui-art.md)
+5. [序列帧动画](05-sequence-animation.md)
+6. [特效](06-vfx.md)
+7. [氛围](07-atmosphere.md)
+8. [音效制作](08-audio-production.md)
+9. [听感量化](09-audio-perception.md)
+10. [工程职责](10-engineering.md)
+
+先阅读适用规范，按实际项目目标填写模板，独立设计与审查，冻结接受合约再实现。未看到真正玩家/设备，不写成已验证。
+
+版本更新：[CHANGELOG.md](CHANGELOG.md)；各独立项目记录采用版本与适用模块，不强制重新加载或无条件迁移旧项目。
+
+11. [高频踩坑与禁止项](11-lessons-and-red-lines.md)
+12. [AI 视觉与实机自检](12-ai-visual-and-self-review.md)
