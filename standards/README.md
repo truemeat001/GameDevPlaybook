@@ -1,4 +1,4 @@
-# 制作规范索引 v1.1（2026-11-26）
+# 制作规范索引
 0. [制作人及多Agent](00-producer-and-workflow.md)
 1. [玩法](01-gameplay.md)
 2. [数值](02-balance.md)
@@ -12,7 +12,7 @@
 10. [工程职责](10-engineering.md)
 11. [高频踩坑与禁止项](11-lessons-and-red-lines.md)
 12. [AI 视觉与实机自检](12-ai-visual-and-self-review.md)
-13. [2D 骨骼动画制作与验收](13-2d-skeletal-animation.md)
+13. [2D 骨骼动画制作与验收](13-2d-skeletal-animation.md) · [制作与审片单](../templates/2d-skeletal-animation-review.md) · [汐岚返修案例](../case-studies/saltwind-courier/2d-animation.md)
 
 先阅读适用规范，按实际项目目标填写模板，独立设计与审查，冻结接受合约再实现。未看到真正玩家/设备，不写成已验证。
 
