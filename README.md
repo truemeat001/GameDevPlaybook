@@ -3,7 +3,7 @@
 本仓库是后续独立游戏项目的制作规范与技术实践来源。案例提供方法与证据。各项目自行确定数值、玩法、美术、世界观与平台基线。
 
 - **开始项目**：把 [AGENTS.md](AGENTS.md) 的执行约定落到项目根目录，锁定本手册版本，再填 [任务单](templates/ASSIGNMENT.md)、[试玩契约](templates/PLAYTEST-CONTRACT.md) 和 [发布检查单](templates/RELEASE-CHECKLIST.md)。
-- **制作规范**：[完整索引](standards/README.md) · [高频踩坑与禁止项](standards/11-lessons-and-red-lines.md) · [AI 视觉与实机自检](standards/12-ai-visual-and-self-review.md) · [2D 骨骼动画](standards/13-2d-skeletal-animation.md)。
+- **制作规范**：[完整索引](standards/README.md) · [高频踩坑与禁止项](standards/11-lessons-and-red-lines.md) · [AI 视觉与实机自检](standards/12-ai-visual-and-self-review.md) · [2D 骨骼动画](standards/13-2d-skeletal-animation.md) · [增量开发与平台证据](standards/14-incremental-production-evidence.md)。
 - **数值案例**：[Desk Titans：点击、伙伴、金币、Boss 与转生](case-studies/desk-titans/balance-model.md)。
 - [汐岚侧面移动动画复盘](case-studies/saltwind-courier/2d-animation.md)记录拆件比例、后坐感、摆臂、大衣遮挡和衔接的返修过程。新角色可复制 [2D 骨骼动画制作与审片单](templates/2d-skeletal-animation-review.md)。
 - **技术方案**：[运行时边界](technical/0001-engine-and-boundaries.md) · [确定性逻辑](technical/0002-deterministic-runtime.md) · [图集与缓存](technical/0003-atlas-and-cache.md) · [音频生命周期](technical/0004-audio-lifecycle.md) · [构建与加载](technical/0005-build-and-loading.md)。
