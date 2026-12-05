@@ -1,5 +1,8 @@
 # 制作规范变更
 
+## 2026-12-06 · 事件驱动VFX实证复盘
+- 新增[三款增量原型R4→R5复盘](../case-studies/incremental-workshop/r5-production.md)，记录真实工序/网络/货运语义而非生成图假态、实际结算时钟与开关trace、云机持久恢复以及实际PCK路径/许可核验。局部阶段GO不等于整套美术/正式上线。
+
 ## 2026-12-05 · 完整制作门禁
 - 新增[第15章](15-full-game-production-gates.md)与[完整制作总控卡](../templates/FULL-PRODUCTION-GATES.md)，从立项至运营全部默认纳入，尤其服装/比例、UI/字体、动作、VFX与音频各有独立门禁。AGENTS与README加入默认执行入口。根据用户明确要求，不等待逐项提醒；相应审批不额外重复。
 
