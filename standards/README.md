@@ -14,6 +14,7 @@
 12. [AI 视觉与实机自检](12-ai-visual-and-self-review.md)
 13. [2D 骨骼动画制作与验收](13-2d-skeletal-animation.md) · [制作与审片单](../templates/2d-skeletal-animation-review.md) · [汐岚返修案例](../case-studies/saltwind-courier/2d-animation.md)
 14. [跨项目增量开发、视觉迭代与平台验收](14-incremental-production-evidence.md)
+15. [完整游戏制作流程与阶段门禁（默认必经）](15-full-game-production-gates.md) · [完整制作总控卡](../templates/FULL-PRODUCTION-GATES.md)
 
 先阅读适用规范，按实际项目目标填写模板，独立设计与审查，冻结接受合约再实现。未看到真正玩家/设备，不写成已验证。
 
