@@ -16,6 +16,7 @@
 14. [跨项目增量开发、视觉迭代与平台验收](14-incremental-production-evidence.md)
 15. [完整游戏制作流程与阶段门禁（默认必经）](15-full-game-production-gates.md) · [完整制作总控卡](../templates/FULL-PRODUCTION-GATES.md)
 16. [剧情、关卡与谜题设计制作规范](16-narrative-and-level-design.md)
+17. [制作总控强制专业门禁](17-discipline-production-hard-gates.md) · [专业交付与状态矩阵](../templates/DISCIPLINE-GATES.md)
 
 先阅读适用规范，按实际项目目标填写模板，独立设计与审查，冻结接受合约再实现。未看到真正玩家/设备，不写成已验证。
 
