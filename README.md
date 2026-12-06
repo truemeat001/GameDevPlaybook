@@ -2,7 +2,7 @@
 
 本仓库是后续独立游戏项目的制作规范与技术实践来源。案例提供方法与证据。各项目自行确定数值、玩法、美术、世界观与平台基线。
 
-- **开始项目**：把 [AGENTS.md](AGENTS.md) 的执行约定落到项目根目录，锁定本手册版本，启用 [完整游戏制作流程与阶段门禁](standards/15-full-game-production-gates.md)，复制 [完整制作总控卡](templates/FULL-PRODUCTION-GATES.md)，再填 [任务单](templates/ASSIGNMENT.md)、[试玩契约](templates/PLAYTEST-CONTRACT.md) 和 [发布检查单](templates/RELEASE-CHECKLIST.md)。
+- **开始项目**：把 [AGENTS.md](AGENTS.md) 的执行约定落到项目根目录，锁定本手册版本，启用 [完整游戏制作流程与阶段门禁](standards/15-full-game-production-gates.md)，复制 [完整制作总控卡](templates/FULL-PRODUCTION-GATES.md) 和 [各专业强制证据门禁](templates/DISCIPLINE-GATES.md)，再填 [任务单](templates/ASSIGNMENT.md)、[试玩契约](templates/PLAYTEST-CONTRACT.md) 和 [发布检查单](templates/RELEASE-CHECKLIST.md)。
 - **制作规范**：[完整索引](standards/README.md) · [高频踩坑与禁止项](standards/11-lessons-and-red-lines.md) · [AI 视觉与实机自检](standards/12-ai-visual-and-self-review.md) · [2D 骨骼动画](standards/13-2d-skeletal-animation.md) · [增量开发与平台证据](standards/14-incremental-production-evidence.md)。
 - **数值案例**：[Desk Titans：点击、伙伴、金币、Boss 与转生](case-studies/desk-titans/balance-model.md)。
 - [汐岚侧面移动动画复盘](case-studies/saltwind-courier/2d-animation.md)记录拆件比例、后坐感、摆臂、大衣遮挡和衔接的返修过程。新角色可复制 [2D 骨骼动画制作与审片单](templates/2d-skeletal-animation-review.md)。
@@ -12,3 +12,5 @@
 - [剧情、关卡与谜题设计规范](standards/16-narrative-and-level-design.md)：专家一手方法、剧情与玩法依赖图、关卡卡片、首次盲测、独立门禁。
 
 后续更新先在这里修订，写明来源、变更和验收，再按需要同步到各项目并记录采用的 commit SHA。已发布项目按版本迁移，不静默更改约束。仓库只收文档、原创工具和人工构造的测试数据；不收第三方安装包、逆向产物、发布私钥、账号数据或游戏素材。
+
+- [制作总控强制专业门禁](standards/17-discipline-production-hard-gates.md)：全套UI（主界面、弹窗、二级及状态）、角色动画、VFX、音频、场景、关卡、实际运行，分别执行 P0–P5 证据链，不以功能过关代替整体质量。
