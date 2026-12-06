@@ -12,3 +12,5 @@
 - [ ] 发布动作已获适用授权；分开验证各渠道实际提供的是哪一份包；保持回退可用。
 
 - [ ] **强制证据预检**：完成 [release-gate.example.json](release-gate.example.json) 的项目副本，按 [方法](../technical/0006-release-evidence-preflight.md) 对实际上传包逐平台运行 `check_release_gate.py` 并记录退出码0。任何缺项、旧包证据、自审或待测都阻断；另有真实非作者审美、实际平台与授权证据，不以自动检查替代。
+
+- [ ] **独立美术质量关**：按[第18章](../standards/18-independent-art-quality-gates.md)逐ID核对对标、三案差异、冻结目标、同条件实机与原速视频、独立盲玩、技术及审美分别签字；任何必评项低于冻结阈值、未覆盖或NO-GO，直接阻断发布。
