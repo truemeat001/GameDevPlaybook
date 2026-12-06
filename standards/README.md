@@ -23,3 +23,5 @@
 版本更新：[CHANGELOG.md](CHANGELOG.md)；各独立项目记录采用版本与适用模块，不强制重新加载或无条件迁移旧项目。
 
 - [机器放行证据预检（G5/G6前置）](../technical/0006-release-evidence-preflight.md) · [机器放行表](../templates/release-gate.example.json)
+
+- 18. [独立美术总监与质量否决门（强制）](18-independent-art-quality-gates.md)

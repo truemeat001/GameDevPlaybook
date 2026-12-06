@@ -11,3 +11,5 @@
 7. 各专业按[第17章强制证据门禁](standards/17-discipline-production-hard-gates.md)与[专业交付矩阵](templates/DISCIPLINE-GATES.md)执行 P0–P5，不允许以功能过关替代UI、动画、VFX、音频、关卡的专业独立验收；主HUD不能代表弹窗/二级UI。无真实资源、实机与独立证据即不得标阶段完成。
 
 8. 每次正式发布/更新，复制 [机器放行表](templates/release-gate.example.json)，按[发布证据预检](technical/0006-release-evidence-preflight.md)登记全专业实际ID、独立证据和候选。上传前强制运行 `python3 tools/check_release_gate.py docs/release-gate.json --root evidence/release --package <实际包> --platform <平台>`；非零直接阻断。每平台单独表、实际包、哈希、非作者审美和授权，退出0不是发布授权，不可手动绕过。
+
+9. 执行 [独立美术质量否决门](standards/18-independent-art-quality-gates.md)：真实对标、三种实质不同设计、同条件实机对照、独立审美与技术分别签字、逐项最低品质阈值；美术总监和总审均非候选作者。任何关键质量NO-GO一律阻断，不得以功能通过或机器预检替代。
