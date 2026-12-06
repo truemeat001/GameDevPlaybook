@@ -57,3 +57,7 @@
 - [Ubisoft UX 实际流程](https://www.ubisoft.com/en-us/company/careers/interns-graduates/articles/min-yee-ux-designer-singapore-toronto)
 - [Naughty Dog: The Last of Us Part II accessibility](https://www.playstation.com/en-us/games/the-last-of-us-part-ii/accessibility/)
 - 第05、06、08、12、13、15、16章的实战方法和原始来源。
+
+## 8. 机器放行前置检查（2026-12-06）
+- 每个发布候选从完整实际ID清单生成 [机器可读清单](../templates/release-gate.example.json)，按 [证据预检](../technical/0006-release-evidence-preflight.md) 执行。P0–P5每条绑定实际候选、独立评审、原始证据与类型化签注；P4原始证据不得复用P3作者文件。一个专业/ID/阶段缺失、条件GO、NO-GO、待测、候选或证据哈希不符均阻断；明确不适用须非作者有范围证据。
+- 每个目标平台/实际包分别校验；上传前必须运行检查器，记录退出码0及独立质量签字。检查器不会上传、不能证明主观品质或人名/授权真实性，制作人不得以退出0冒充独立审片或公开后实际校验。任何未通过不覆盖旧版。

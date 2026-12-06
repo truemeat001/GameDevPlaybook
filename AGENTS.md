@@ -9,3 +9,5 @@
 6. 所有新游戏默认启用 [完整制作流程与阶段门禁](standards/15-full-game-production-gates.md)，开始即复制 [完整制作总控卡](templates/FULL-PRODUCTION-GATES.md)。制作人主动排查每一项（包括角色服装、字体、UI、动作、VFX、音频、完整内容、真实平台与上架），独立Agent签阶段证据，明确不适用的才记录理由跳过；不等待用户重复提醒，不额外设置重复用户审批。
 
 7. 各专业按[第17章强制证据门禁](standards/17-discipline-production-hard-gates.md)与[专业交付矩阵](templates/DISCIPLINE-GATES.md)执行 P0–P5，不允许以功能过关替代UI、动画、VFX、音频、关卡的专业独立验收；主HUD不能代表弹窗/二级UI。无真实资源、实机与独立证据即不得标阶段完成。
+
+8. 每次正式发布/更新，复制 [机器放行表](templates/release-gate.example.json)，按[发布证据预检](technical/0006-release-evidence-preflight.md)登记全专业实际ID、独立证据和候选。上传前强制运行 `python3 tools/check_release_gate.py docs/release-gate.json --root evidence/release --package <实际包> --platform <平台>`；非零直接阻断。每平台单独表、实际包、哈希、非作者审美和授权，退出0不是发布授权，不可手动绕过。

@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "project": "",
+  "version": "",
+  "producer": "",
+  "channel": "",
+  "source_commit": "",
+  "playbook_commit": "",
+  "candidate_sha256": "",
+  "target_platforms": [],
+  "disciplines": {
+    "gameplay": {
+      "applicable": true,
+      "authors": [],
+      "inventory": {
+        "reviewer": "",
+        "status": "PENDING",
+        "complete": false,
+        "required_ids": [],
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "items": {}
+    },
+    "character_art": {
+      "applicable": true,
+      "authors": [],
+      "inventory": {
+        "reviewer": "",
+        "status": "PENDING",
+        "complete": false,
+        "required_ids": [],
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "items": {}
+    },
+    "animation": {
+      "applicable": true,
+      "authors": [],
+      "inventory": {
+        "reviewer": "",
+        "status": "PENDING",
+        "complete": false,
+        "required_ids": [],
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "items": {}
+    },
+    "environment": {
+      "applicable": true,
+      "authors": [],
+      "inventory": {
+        "reviewer": "",
+        "status": "PENDING",
+        "complete": false,
+        "required_ids": [],
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "items": {}
+    },
+    "ui": {
+      "applicable": true,
+      "authors": [],
+      "inventory": {
+        "reviewer": "",
+        "status": "PENDING",
+        "complete": false,
+        "required_ids": [],
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "items": {}
+    },
+    "vfx": {
+      "applicable": true,
+      "authors": [],
+      "inventory": {
+        "reviewer": "",
+        "status": "PENDING",
+        "complete": false,
+        "required_ids": [],
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "items": {}
+    },
+    "audio": {
+      "applicable": true,
+      "authors": [],
+      "inventory": {
+        "reviewer": "",
+        "status": "PENDING",
+        "complete": false,
+        "required_ids": [],
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "items": {}
+    },
+    "narrative_levels": {
+      "applicable": true,
+      "authors": [],
+      "inventory": {
+        "reviewer": "",
+        "status": "PENDING",
+        "complete": false,
+        "required_ids": [],
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "items": {}
+    },
+    "engineering": {
+      "applicable": true,
+      "authors": [],
+      "inventory": {
+        "reviewer": "",
+        "status": "PENDING",
+        "complete": false,
+        "required_ids": [],
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "items": {}
+    },
+    "store_release": {
+      "applicable": true,
+      "authors": [],
+      "inventory": {
+        "reviewer": "",
+        "status": "PENDING",
+        "complete": false,
+        "required_ids": [],
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "items": {}
+    }
+  },
+  "release": {
+    "status": "PENDING",
+    "candidate_sha256": "",
+    "independent_reviewer": "",
+    "authorized": false,
+    "authorization_scope": "",
+    "rollback_mode": "",
+    "rollback_sha256": null,
+    "rollback_plan": "",
+    "conclusion": "",
+    "evidence": []
+  },
+  "example_item_shape": {
+    "phases": {
+      "P0": {
+        "status": "PENDING",
+        "reviewer": "",
+        "conclusion": "",
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "P1": {
+        "status": "PENDING",
+        "reviewer": "",
+        "conclusion": "",
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "P2": {
+        "status": "PENDING",
+        "reviewer": "",
+        "conclusion": "",
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "P3": {
+        "status": "PENDING",
+        "reviewer": "",
+        "conclusion": "",
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "P4": {
+        "status": "PENDING",
+        "reviewer": "",
+        "conclusion": "",
+        "candidate_sha256": "",
+        "evidence": []
+      },
+      "P5": {
+        "status": "PENDING",
+        "reviewer": "",
+        "conclusion": "",
+        "candidate_sha256": "",
+        "evidence": []
+      }
+    }
+  }
+}

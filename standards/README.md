@@ -21,3 +21,5 @@
 先阅读适用规范，按实际项目目标填写模板，独立设计与审查，冻结接受合约再实现。未看到真正玩家/设备，不写成已验证。
 
 版本更新：[CHANGELOG.md](CHANGELOG.md)；各独立项目记录采用版本与适用模块，不强制重新加载或无条件迁移旧项目。
+
+- [机器放行证据预检（G5/G6前置）](../technical/0006-release-evidence-preflight.md) · [机器放行表](../templates/release-gate.example.json)

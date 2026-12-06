@@ -46,3 +46,6 @@
 
 ## 实际复盘
 - [三款增量原型事件驱动VFX与独立验收（R4→R5）](../case-studies/incremental-workshop/r5-production.md)：真实状态与错误概念图分离、结算与表现时钟、开关trace、云机恢复及实际包许可证枚举。案例不视为发布验收。
+
+## 机器放行前置检查
+G5/G6 正式放行在各专业真实签字之外，必须按 [发布证据预检](../technical/0006-release-evidence-preflight.md) 逐实际包运行 [机器放行表](../templates/release-gate.example.json)。未通过、没有真实授权或主观/实际平台独立验收均阻断发布；不可将条件通过或缺项当作GO。

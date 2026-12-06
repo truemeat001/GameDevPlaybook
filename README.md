@@ -14,3 +14,5 @@
 后续更新先在这里修订，写明来源、变更和验收，再按需要同步到各项目并记录采用的 commit SHA。已发布项目按版本迁移，不静默更改约束。仓库只收文档、原创工具和人工构造的测试数据；不收第三方安装包、逆向产物、发布私钥、账号数据或游戏素材。
 
 - [制作总控强制专业门禁](standards/17-discipline-production-hard-gates.md)：全套UI（主界面、弹窗、二级及状态）、角色动画、VFX、音频、场景、关卡、实际运行，分别执行 P0–P5 证据链，不以功能过关代替整体质量。
+
+- **发布硬门禁**：[机器可读放行表](templates/release-gate.example.json) · [使用方法](technical/0006-release-evidence-preflight.md) · [校验器](tools/check_release_gate.py)。每个目标包分别校验，缺项、非作者证据缺失或包SHA变化即阻断；不能代替独立审美和真实平台验收。
