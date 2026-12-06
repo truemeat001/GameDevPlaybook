@@ -16,3 +16,5 @@
 - [制作总控强制专业门禁](standards/17-discipline-production-hard-gates.md)：全套UI（主界面、弹窗、二级及状态）、角色动画、VFX、音频、场景、关卡、实际运行，分别执行 P0–P5 证据链，不以功能过关代替整体质量。
 
 - **发布硬门禁**：[机器可读放行表](templates/release-gate.example.json) · [使用方法](technical/0006-release-evidence-preflight.md) · [校验器](tools/check_release_gate.py)。每个目标包分别校验，缺项、非作者证据缺失或包SHA变化即阻断；不能代替独立审美和真实平台验收。
+
+- **独立美术质量否决门**：[第18章](standards/18-independent-art-quality-gates.md)：独立美术总监、三案真实差异、同条件实机对照、逐项评分与技术/审美分签；适用于新项目和增量更新。
